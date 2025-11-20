@@ -1,0 +1,284 @@
+================================================================================
+                    CHIP ESCAPE GAME - DESCRIPTION
+================================================================================
+
+GAME OVERVIEW:
+--------------
+Chip Escape is an exciting JavaScript-based action game where your goal is to
+collect all chips in each room and escape through the exit door. Navigate through
+3 challenging rooms while avoiding moving insects that will end your game if you
+touch them!
+
+================================================================================
+OBJECTIVE:
+----------
+1. Collect ALL chips in each room
+2. Avoid touching any insects
+3. Reach the green exit door (unlocks after collecting all chips)
+4. Progress through all 3 rooms to win
+
+================================================================================
+GAME FEATURES:
+--------------
+
+1. THREE UNIQUE ROOMS:
+   - Room 1 (Red Theme): 3 chips, 3 insects
+   - Room 2 (Teal Theme): 4 chips, 4 insects
+   - Room 3 (Mint Theme): 5 chips, 5 insects
+   
+   Each room has:
+   - Unique color scheme
+   - Different wall layouts and obstacles
+   - Increasing difficulty
+
+2. MOVING INSECTS:
+   - Beetles: Brown, 6-legged, slow but steady
+   - Flies: Green, fast-moving with animated wings
+   - Spiders: Dark brown, 8-legged, unpredictable movement
+   - Ants: Black, segmented body, medium speed
+   - Bees: Yellow with black stripes, fast with wing animation
+   
+   Insects:
+   - Move continuously in all directions
+   - Bounce off walls and obstacles
+   - Have random movement variations
+   - Rotate and animate as they move
+   - Will end your game if touched!
+
+3. COLLECTIBLE CHIPS:
+   - Each chip has a unique color
+   - Rotating and pulsing animation
+   - Glowing effects
+   - Must collect ALL chips to unlock exit
+
+4. EXIT DOORS:
+   - Locked (gray) until all chips are collected
+   - Unlocks (green) when all chips collected
+   - Pulsing animation when active
+   - Arrow indicator showing direction
+
+5. VISUAL EFFECTS:
+   - Player trail effect
+   - Glowing walls matching room colors
+   - Animated insects with type-specific designs
+   - Smooth particle effects
+   - Gradient backgrounds
+   - Shadow and glow effects
+
+6. SOUND EFFECTS:
+   - Chip collection sound (high-pitched beep)
+   - Room transition sound
+   - Game over sound (low sawtooth)
+   - Win celebration sound
+   - Background ambient sounds
+
+================================================================================
+CONTROLS:
+---------
+- Arrow Keys: ↑ ↓ ← → (Move player)
+- WASD Keys: W A S D (Move player)
+
+Movement:
+- Smooth, continuous movement
+- Collision detection with walls
+- Collision detection with insects (game over)
+
+================================================================================
+GAME MECHANICS:
+---------------
+
+1. MOVEMENT:
+   - Player moves at 3 pixels per frame
+   - Cannot pass through walls
+   - Cannot pass through insects (loses game)
+   - Stays within room boundaries
+
+2. CHIP COLLECTION:
+   - Walk over chips to collect them
+   - Chips disappear when collected
+   - Counter updates in real-time
+   - Sound plays on collection
+
+3. EXIT UNLOCKING:
+   - Exit door is locked initially
+   - Unlocks when ALL chips in room are collected
+   - Green pulsing animation when active
+   - Walk into exit to proceed to next room
+
+4. INSECT COLLISION:
+   - Touching any insect = GAME OVER
+   - Game immediately resets
+   - All progress lost
+   - Returns to Room 1
+   - All chips reset
+   - Insects reset to starting positions
+
+5. PROGRESSION:
+   - Complete Room 1 → Move to Room 2
+   - Complete Room 2 → Move to Room 3
+   - Complete Room 3 → WIN THE GAME!
+
+================================================================================
+GAME STATES:
+-----------
+
+1. PLAYING:
+   - Player can move freely
+   - Insects moving continuously
+   - Collecting chips
+   - Normal gameplay
+
+2. GAME OVER:
+   - Red overlay appears
+   - "BUG HIT!" message
+   - Player movement disabled
+   - Insects continue moving
+   - Auto-restart after 1.5 seconds
+
+3. WIN:
+   - Green victory screen
+   - Congratulations message
+   - "Play Again" button
+   - All rooms completed
+
+================================================================================
+TECHNICAL DETAILS:
+------------------
+
+Technology:
+- Pure JavaScript (no frameworks)
+- HTML5 Canvas for rendering
+- Web Audio API for sound effects
+- CSS3 for UI styling
+
+Performance:
+- 60 FPS animation
+- Smooth collision detection
+- Efficient rendering
+- Real-time updates
+
+Browser Compatibility:
+- Modern browsers with Canvas support
+- Web Audio API support recommended
+- ES6+ JavaScript features
+
+================================================================================
+GAME STRATEGY TIPS:
+------------------
+
+1. OBSERVE FIRST:
+   - Watch insect movement patterns
+   - Plan your route before moving
+   - Identify safe paths to chips
+
+2. TIMING IS KEY:
+   - Wait for insects to move away
+   - Time your movements between insect paths
+   - Don't rush - be patient
+
+3. CHIP PRIORITY:
+   - Collect chips in order of difficulty
+   - Get easy chips first
+   - Save hard-to-reach chips for last
+
+4. EXIT POSITIONING:
+   - Remember where exit is located
+   - Plan your final approach
+   - Make sure you have a clear path
+
+5. ROOM AWARENESS:
+   - Learn each room's layout
+   - Understand wall positions
+   - Know where insects spawn
+
+================================================================================
+ROOM LAYOUTS:
+------------
+
+ROOM 1 (Red - 3 Chips, 3 Insects):
+- Vertical wall on left side
+- Horizontal wall in middle
+- Exit: Bottom right
+- Difficulty: Easy
+
+ROOM 2 (Teal - 4 Chips, 4 Insects):
+- Multiple wall sections
+- Horizontal platform in middle
+- Exit: Bottom left
+- Difficulty: Medium
+
+ROOM 3 (Mint - 5 Chips, 5 Insects):
+- Complex wall maze
+- Multiple platforms
+- Exit: Top right
+- Difficulty: Hard
+
+================================================================================
+INSECT BEHAVIOR:
+---------------
+
+All insects:
+- Move continuously in their assigned direction
+- Bounce off walls and room boundaries
+- Have random movement variations
+- Rotate as they move
+- Cannot be stopped or destroyed
+
+Movement Patterns:
+- Some move in straight lines
+- Some move diagonally
+- Some change direction randomly
+- Speed varies by type
+
+================================================================================
+SCORING:
+--------
+- Chips Collected: Tracked per room and total
+- Room Progress: Current room number displayed
+- No time limit
+- No score system - just survival and completion
+
+================================================================================
+TROUBLESHOOTING:
+---------------
+
+If game doesn't start:
+- Check browser console for errors
+- Ensure JavaScript is enabled
+- Try refreshing the page
+
+If sounds don't play:
+- Check browser audio permissions
+- Some browsers require user interaction first
+- Audio may be muted
+
+If performance is slow:
+- Close other browser tabs
+- Update your browser
+- Check system resources
+
+================================================================================
+FUTURE ENHANCEMENTS (Possible):
+-------------------------------
+- More rooms
+- Power-ups (speed boost, temporary invincibility)
+- Different difficulty levels
+- Score system with time bonuses
+- Leaderboard
+- More insect types
+- Boss insects
+- Checkpoint system
+- Lives system
+
+================================================================================
+CREDITS:
+--------
+Game Type: Action/Adventure
+Genre: Arcade/Puzzle
+Controls: Keyboard
+Platform: Web Browser
+
+Enjoy the game and good luck escaping!
+
+================================================================================
+
